@@ -1,0 +1,10 @@
+# Local secrets — never commit
+.env
+
+# Tracker runtime (encrypted IMAP creds, queued events)
+Tracker/secure/
+Tracker/offline_logs/
+*.pyc
+__pycache__/
+.venv/
+venv/

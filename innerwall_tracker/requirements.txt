@@ -1,0 +1,5 @@
+pymongo
+cryptography
+psutil
+requests
+python-dotenv

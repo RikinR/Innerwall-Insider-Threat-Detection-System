@@ -1,0 +1,126 @@
+# =============================================================================
+# Innerwall — Insider Threat Detection System (monorepo root)
+# =============================================================================
+
+# --- Secrets & local environment (never commit) ---
+**/.env
+**/.env.local
+**/.env.*.local
+!**/.env.example
+*.pem
+*.p12
+*.key
+client_secrets.json
+mycreds.txt
+credentials.json
+**/service-account*.json
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.stackdump
+
+# --- Editors & IDEs ---
+.idea/
+*.iml
+*.ipr
+*.iws
+# VS Code: uncomment to ignore the whole folder (keeps shared launch.json/tasks in repo by default)
+# .vscode/
+*.swp
+*.swo
+*~
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+.tox/
+.nox/
+*.cover
+.hypothesis/
+.python-version
+celerybeat-schedule
+
+# --- Jupyter ---
+**/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Innerwall tracker (runtime / encrypted creds) ---
+innerwall_tracker/Tracker/secure/
+innerwall_tracker/Tracker/offline_logs/
+
+# --- ML / large data (innerwall_insider_threat_detection_ai-main) ---
+innerwall_insider_threat_detection_ai-main/dataset/
+innerwall_insider_threat_detection_ai-main/models/
+innerwall_insider_threat_detection_ai-main/additional_scripts/
+innerwall_insider_threat_detection_ai-main/local_tfrecord_cache/
+innerwall_insider_threat_detection_ai-main/local_tfrecord_output/
+
+# --- Logs & temp ---
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache
+
+# --- Node (if used under any subproject) ---
+node_modules/
+
+# --- Flutter / Dart (common artifacts; innerwall_frontend-main also has .gitignore) ---
+**/doc/api/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/build/
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*sync/
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vagrant/
+**/ios/**/DerivedData/
+**/ios/**/Icon?
+**/ios/**/Pods/
+**/ios/**/.symlinks/
+**/ios/**/profile
+**/ios/**/xcuserdata
+**/ios/.generated/
+**/ios/Flutter/.last_build_id
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/**/key.properties
+*.jks
+**/app.*.symbols
+**/app.*.map.json
